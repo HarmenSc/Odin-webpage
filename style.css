@@ -4,7 +4,23 @@ body{
     flex-direction: column;
 }
 
-.hero-section, .footer{
+.hero-section, .header, .footer{
     background-color: #1f2937
 
+}
+
+.hero-section .intro h1 {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.hero-section .intro p,
+.header .nav a,
+.header .logo{
+    color: #e5e7eb;
+}
+
+a{
+    text-decoration: none;
 }
