@@ -5,6 +5,10 @@ body{
     margin: 0;
 }
 
+.container {
+    padding: 0 40px;
+}
+
 .hero-section, .header, .footer{
     background-color: #1f2937
 
@@ -14,6 +18,11 @@ body{
     font-size: 48px;
     color: #f9faf8;
     font-weight: 900;
+}
+
+.hero-section .image-block{
+    font-size: 24px;
+    color: #f9faf8;
 }
 
 .hero-section .intro p,
@@ -32,6 +41,21 @@ a{
     text-decoration: none;
 }
 
-.container {
-    padding: 0 40px;    /* Optional padding */
+button {
+    background-color: #3882f6;
+    color: white;
+    border-color: #3882f6;
+    border-style: solid;
+    border-radius: 5px;
+}
+
+#call-to-action-button {
+    border-color: white;
+
+}
+
+#call-to-action {
+    background-color: #3882f6;
+    color: white;
+    border-radius: 5px;
 }
