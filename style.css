@@ -59,3 +59,33 @@ button {
     color: white;
     border-radius: 5px;
 }
+
+.card-container .container {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+}
+
+.card {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.quotation {
+    background-color: #e5e7eb;
+    padding: 40px 0;
+    text-align: center;
+}
+
+#quote-text {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+}
+
+#quote-attribution {
+    font-size: 24px;
+    color: #1f2937;
+    font-weight: 700;
+    text-align: right;
+}
