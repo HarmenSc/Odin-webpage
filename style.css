@@ -6,8 +6,8 @@ body{
 }
 
 .container {
-    padding-left: 10%;
-    padding-right: 10%;
+    padding-left: 20%;
+    padding-right: 20%;
 }
 
 .hero-section, .header, .footer{
@@ -53,13 +53,14 @@ button {
 
 #call-to-action-button {
     border-color: white;
-
 }
 
 #call-to-action {
     background-color: #3882f6;
     color: white;
     border-radius: 5px;
+    padding: 20px;
+    flex: 1;
 }
 
 .card-title {
@@ -89,6 +90,7 @@ button {
     color: #1f2937;
     font-weight: 700;
     text-align: right;
+    align-self: flex-end;
 }
 
 /* Flexbox */
@@ -152,4 +154,19 @@ button {
     text-align: center;
     width: 100%;
     word-wrap: break-word;
+}
+
+.hero-section,
+.information,
+.quotation,
+.subscribe-container {
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+}
+
+.information,
+.quotation {
+    flex-direction: column;
+    justify-content: center;
 }
